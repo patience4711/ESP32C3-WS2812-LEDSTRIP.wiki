@@ -1,5 +1,5 @@
 ## timers
-With the build-in timers we can schedule switching of the lamp. For each timer we can set the desired brightnes it should switch. This opens the possibility to have for instance a very energy efficient nightlight.
+With the build-in timers we can schedule switching of the lamp. For each timer we can set the desired color and brightnes that it should switch. 
 
 
 ## setting the timers
@@ -18,3 +18,5 @@ When the day overflows, the timers are recalculated for the new day. A timer tha
 3. In the journal you can see when timers switch the lamp and when they are calculated.<br><br>
 ![timers](https://github.com/user-attachments/assets/9f51ed4a-0686-48b5-8fb4-3b984b8297d2)
 
+## overrides
+When a timer has switched on, the light can be switched off via ui, mwtt, voice. In such cases the timer wil be disarmed otherwise iw would switch on again.
