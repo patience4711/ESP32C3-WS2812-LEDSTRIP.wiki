@@ -1,4 +1,4 @@
-for the behaviour of our ledstrip we can do some settings.
+To controll the behaviour of our ledstrip we can edit some settings.
 ### preset scene
 This value determines the scene in wich the strip starts after an 'on' command other than webui (domoticz, rainmaker, http).
 if we set a value of 0, an "on" command switched the last state of the light on. 
