@@ -2,6 +2,7 @@
 The ledstrip can be controlled in several ways. There are some important things to know as to the behaviour of the control elements. Below some explanation. 
 ### 1. Persistance
 When the light is switched of, all settings are remembered, the scene, color and brightness. This means that when is it switched on, f.i. by a voice command,  it always returns to the last state.
+This is true when in the settings, scene = 0. If we set scene to 4, an on command will start scene 4 (color) with the predefined (settings hue and saturation) values.
 
 ### 2. The webinterface. 
 We have multiple control elements here, 6 ui buttons and 3 sliders. Any button other than the off button, or slider, switches the strip on. With the sliders we can also set a brightness level. When we slide to a value, the lamp goes on when it was off. Else, the dim level changes. We can also switch off when we slide completely to the left. Better is to switch off with the virtual button because the last dim level is remembered then. (When this is made 0 with the slider, the default level is set). 
