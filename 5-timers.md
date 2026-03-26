@@ -1,5 +1,5 @@
 ## timers
-With the build-in timers we can schedule switching of the lamp. For each timer we can set the desired color and brightnes that it should switch. 
+With the build-in timers we can schedule switching of the lamp. For each timer we can set the desired scene and brightness that it should switch on. 
 
 
 ## setting the timers
