@@ -5,7 +5,7 @@ The software can control a WS2812 led strip. Above you see the frontpage. If the
 
 When other entities like MQTT, GoogleHome, a button, domoticz, change the state, this is reflected in all the user interfaces.
 
-We can set the properties if the light bij moving the sliders. We can set the hue and saturation to set the color and the dim slider for the brightness. At switch-on this level is remembered and used. The device has its own time management that is synchonized every night with the internet. It calculates the switch times for each timer at the present day. The timer switches on in a predefined scene and brightmess value. 
+By moving the sliders we can set the hue and saturation to set the color and the dim slider for the brightness. At switch-on the level is remembered and used. The device has its own time management that is synchonized every night with the internet. It calculates the switch times for each timer at the present day. The timer switches on in a predefined scene and brightmess value. 
 
 The menu is only accessable with a admin password. And only from within your own home network. There are links to several settings and information, a reboot command and a factory reset command.
 
