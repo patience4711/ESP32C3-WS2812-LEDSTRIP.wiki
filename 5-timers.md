@@ -1,5 +1,5 @@
 ## timers
-With the build-in timers we can schedule switching of the lamp. For each timer we can set the desired scene and brightness that it should switch on. 
+With the build-in timers we can schedule switching of the lamp. For each timer we can set the desired scene and brightness that it should switch on. This way we can have a very dim nightlight in the color of our choice. 
 
 
 ## setting the timers
