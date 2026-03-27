@@ -11,5 +11,12 @@ The menu is only accessable with a admin password. And only from within your own
 
 ### various means of control
 We can control the device with the web-ui, rainmaker app, voice commands (google home), mosquitto and http commands. All these controllers have to communicate to reflect the current state in their user interfaces. If we p.e. move the slider in rainmaker app, this is also seen by domoticz and the webui of the ESP. And vice versa.
- 
+
+### example
+With the help of presets we can control the behaviour of out ledstrip.
+An example of the numerous options: When we say "hey google,  ledstrip on":
+ - if we don't have presets, the strip goes on in the state it was when previously switched off. 
+ - if we have a preset scene 1 (warm white), the strip goes on in warm white.
+ - if we have preset scene 4 (color) , the lamp goes on in the last set color.
+ - if we have preset scene 4 (color) and presets for hue and sat, the lamp goes on in the preset color.
 
